@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Geist', sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+.navbar {
+  width: 100%;
+  border-bottom: 1px solid #eee;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+.nav-content {
+  padding: 12px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #2B3F6D;
+}
+
+nav a {
+  margin: 0 25px;
+  text-decoration: none;
+  font-family: 'Geist', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #2B3F6D;
+}
+
+.login {
+  font-family: 'Geist', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #2B3F6D;
+  text-decoration: none;
+}
+
+.signup {
+  font-family: 'Geist', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #FFFFFF;
+  width: 82px;
+  height: 36px;
+  background: #2B3F6D;
+  border: none;
+  border-radius: 5px;
+  opacity: 1;
+}
+
+.footer {
+  width: 100%;
+  height: 385px;
+  background: rgba(210, 232, 247, 0.25);
+  padding: 60px 20px 20px 20px;
+  box-sizing: border-box;
+  margin-top: 70px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  padding: 12px 0;
+  margin: 0 auto;
+}
+
+.footer-shifra {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #2B3F6D;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  font-family: 'Geist', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0;
+  color: #2B3F6D;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-family: 'Geist', sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 23px;
+  letter-spacing: 0;
+  color: #2B3F6D;
+}
+
+.footer a {
+  font-family: 'Geist', sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 23px;
+  letter-spacing: 0;
+  color: #2B3F6D;
+  display: block;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-divider {
+  width: 100%;
+  max-width: 1234px;
+  height: 1px;
+  margin: 30px auto 20px;
+  background-color: rgba(243, 244, 246, 0.12);
+  opacity: 0.6;
+  box-shadow: inset 0px 4px 3px rgba(0, 0, 0, 0.1);
+}
+
+footer .copyright {
+  font-family: 'Geist', sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 23px;
+  letter-spacing: 0;
+  color: #2B3F6D;
+  text-align: center;
+  margin-top: 40px;
+}
